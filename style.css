@@ -1,0 +1,30 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin:0;
+    background-color: hsl(47, 88%, 63%);
+    font-family:"figtree",sans-serif;
+    padding:45px;
+    border:3px solid red;}
+    
+
+
+article {        
+      
+               
+             width:384px;
+             padding:24px;
+             margin-inline:auto;  
+             background-color:hsl(0, 0%, 100%);    
+     
+}
+
+.separately {
+        display:flex;
+        gap:20px; 
+        align-items:center;
+}
+
