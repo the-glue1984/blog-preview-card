@@ -6,9 +6,12 @@
 body {
     margin:0;
     background-color: hsl(47, 88%, 63%);
-    font-family:"figtree",sans-serif;
+    font-family:"Figtree",sans-serif;
     padding:45px;
-    border:3px solid red;}
+    
+    font-weight:500;
+}
+    
     
 
 
@@ -18,13 +21,67 @@ article {
              width:384px;
              padding:24px;
              margin-inline:auto;  
-             background-color:hsl(0, 0%, 100%);    
-     
+             background-color:hsl(0, 0%, 100%);
+             border: 1px solid black; 
+             box-shadow: 8px 8px 0px #111111;  
+             border-radius:10px; 
+    
 }
+
+img {
+    border-radius:10px;
+   
+    
+}
+
+a {
+    text-decoration:none;
+}
+
+h1 a {
+    color: #000000;
+}
+
+.learning {
+            display:inline-block;
+            background-color: hsl(47, 88%, 63%);
+            padding: 10px 15px;
+            font-weight:bold;
+            border-radius:10px;
+            margin-top:25px;
+           
+}
+
+
 
 .separately {
         display:flex;
-        gap:20px; 
+        gap:15px; 
         align-items:center;
+        
 }
 
+.separately p {
+    margin: 0;
+     line-height: 1;
+     font-weight:bold;
+    
+}
+    
+ 
+h1 {
+    margin:0;
+     color: #000000;
+    font-weight:800;
+    font-size:24px;
+   
+   
+}
+
+p {
+        
+      
+        font-size:16px;
+        line-height: 1.5;
+        
+}
