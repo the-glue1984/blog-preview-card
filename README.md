@@ -3,6 +3,15 @@
 A responsive blog preview card built as part of a
 Frontend Mentor challenge.
 
+## Screenshot
+
+![Blog Preview Card Screenshot](images/screenshot.png)
+
+## Links
+
+- [Live Site](https://the-glue1984.github.io/blog-preview-card/)
+- [Frontend Mentor Challenge](https://www.frontendmentor.io/challenges/blog-preview-card-ckPaj01IcS)
+
 ## Overview
 
 This project focuses on recreating a provided design
